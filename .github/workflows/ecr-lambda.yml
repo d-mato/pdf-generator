@@ -1,9 +1,10 @@
 name: Build docker image for Lambda
 
 on:
-  push:
-    branches:
-      - main
+  # push:
+  #   branches:
+  #     - main
+  workflow_dispatch:
 
 env:
   AWS_REGION: ap-northeast-1
