@@ -1,7 +1,8 @@
 variable "repository_name" {}
 
 resource "aws_ecr_repository" "this" {
-  name = var.repository_name
+  name         = var.repository_name
+  force_delete = true
 }
 
 resource "aws_ecr_lifecycle_policy" "this" {
